@@ -1,1 +1,1 @@
-Welcome to the cyclesoftware.github.io wiki!
+Moved to: https://wiki.cyclesoftware.nl/books/slate !!
