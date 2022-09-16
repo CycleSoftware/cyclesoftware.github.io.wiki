@@ -1,2 +1,0 @@
-Voor ontwikkeling kan slate een local server opzetten run: docker run --rm --name slate -p 4567:4567 -v $pwd/source:/srv/slate/source slatedocs/slate serve
-Je kan dan naar http://localhost:4567 en werken zonder te builden
